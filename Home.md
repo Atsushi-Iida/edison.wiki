@@ -24,3 +24,6 @@ npm-install-missing
 
 ## サーバー起動
 DEBUG=edison:* npm start
+
+## サーバーアクセス
+http://192.168.1.6:3000/
